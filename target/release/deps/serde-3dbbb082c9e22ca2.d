@@ -1,0 +1,14 @@
+C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps\serde-3dbbb082c9e22ca2.d: C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\build\serde-69bff8211877dc0b\out/private.rs
+
+C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps\libserde-3dbbb082c9e22ca2.rlib: C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\build\serde-69bff8211877dc0b\out/private.rs
+
+C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps\libserde-3dbbb082c9e22ca2.rmeta: C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\build\serde-69bff8211877dc0b\out/private.rs
+
+C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs:
+C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs:
+C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs:
+C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs:
+C:\Users\chand\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs:
+C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\build\serde-69bff8211877dc0b\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\chand\\Desktop\\transformer_timeseries\\iTransformer\\target\\release\\build\\serde-69bff8211877dc0b\\out

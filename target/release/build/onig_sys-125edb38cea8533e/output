@@ -1,0 +1,213 @@
+cargo:rerun-if-env-changed=RUSTONIG_DYNAMIC_LIBONIG
+cargo:rerun-if-env-changed=RUSTONIG_STATIC_LIBONIG
+cargo:rerun-if-env-changed=RUSTONIG_SYSTEM_LIBONIG
+cargo:rerun-if-env-changed=CC_FORCE_DISABLE
+CC_FORCE_DISABLE = None
+cargo:rerun-if-env-changed=CC_PREFER_CLANG_CL_OVER_MSVC
+CC_PREFER_CLANG_CL_OVER_MSVC = None
+cargo:rerun-if-env-changed=VCINSTALLDIR
+VCINSTALLDIR = None
+cargo:rerun-if-env-changed=VSTEL_MSBuildProjectFullPath
+VSTEL_MSBuildProjectFullPath = None
+cargo:rerun-if-env-changed=VCToolsVersion
+VCToolsVersion = None
+cargo:rerun-if-env-changed=VSCMD_ARG_VCVARS_SPECTRE
+VSCMD_ARG_VCVARS_SPECTRE = None
+cargo:rerun-if-env-changed=WindowsSdkDir
+WindowsSdkDir = None
+cargo:rerun-if-env-changed=WindowsSDKVersion
+WindowsSDKVersion = None
+cargo:rerun-if-env-changed=LIB
+LIB = None
+PATH = Some(C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release;C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\1E.Performance.Assist\Extensibility\NomadBranch;C:\msys64\mingw64\bin;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\msys64\ucrt64\bin;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\chand\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\chand\AppData\Local\Programs\Python\Python313\;C:\Users\chand\AppData\Local\Programs\Python\Launcher\;C:\Users\chand\.cargo\bin;C:\Users\chand\AppData\Local\Microsoft\WindowsApps;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\chand\GitHubDesktop\bin;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\chand\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+cargo:rerun-if-env-changed=INCLUDE
+INCLUDE = None
+cargo:rerun-if-env-changed=CC_x86_64-pc-windows-msvc
+CC_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_x86_64_pc_windows_msvc
+CC_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_CC
+HOST_CC = None
+cargo:rerun-if-env-changed=CC
+CC = None
+cargo:rerun-if-env-changed=EXTERNAL_INCLUDE
+cargo:rerun-if-env-changed=CL
+cargo:rerun-if-env-changed=_CL_
+cargo:rerun-if-env-changed=LIBPATH
+cargo:rerun-if-env-changed=CRATE_CC_NO_DEFAULTS
+CRATE_CC_NO_DEFAULTS = None
+cargo:rerun-if-env-changed=CFLAGS
+CFLAGS = None
+cargo:rerun-if-env-changed=HOST_CFLAGS
+HOST_CFLAGS = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64_pc_windows_msvc
+CFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=CFLAGS_x86_64-pc-windows-msvc
+CFLAGS_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=CC_ENABLE_DEBUG_OUTPUT
+regexec.c
+regerror.c
+regparse.c
+regext.c
+regcomp.c
+reggnu.c
+regenc.c
+regsyntax.c
+regtrav.c
+regversion.c
+st.c
+onig_init.c
+unicode.c
+ascii.c
+utf8.c
+utf16_be.c
+utf16_le.c
+utf32_be.c
+utf32_le.c
+euc_jp.c
+sjis.c
+iso8859_1.c
+iso8859_2.c
+iso8859_3.c
+iso8859_4.c
+iso8859_5.c
+iso8859_6.c
+iso8859_7.c
+iso8859_8.c
+iso8859_9.c
+iso8859_10.c
+iso8859_11.c
+iso8859_13.c
+iso8859_14.c
+iso8859_15.c
+iso8859_16.c
+euc_tw.c
+euc_kr.c
+big5.c
+gb18030.c
+koi8_r.c
+cp1251.c
+euc_jp_prop.c
+sjis_prop.c
+unicode_unfold_key.c
+unicode_fold1_key.c
+unicode_fold2_key.c
+unicode_fold3_key.c
+CC_FORCE_DISABLE = None
+cargo:rerun-if-env-changed=AR_x86_64-pc-windows-msvc
+AR_x86_64-pc-windows-msvc = None
+cargo:rerun-if-env-changed=AR_x86_64_pc_windows_msvc
+AR_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=HOST_AR
+HOST_AR = None
+cargo:rerun-if-env-changed=AR
+AR = None
+CC_PREFER_CLANG_CL_OVER_MSVC = None
+VCINSTALLDIR = None
+VSTEL_MSBuildProjectFullPath = None
+VCToolsVersion = None
+VSCMD_ARG_VCVARS_SPECTRE = None
+WindowsSdkDir = None
+WindowsSDKVersion = None
+LIB = None
+PATH = Some(C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release;C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\1E.Performance.Assist\Extensibility\NomadBranch;C:\msys64\mingw64\bin;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\msys64\ucrt64\bin;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\chand\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\chand\AppData\Local\Programs\Python\Python313\;C:\Users\chand\AppData\Local\Programs\Python\Launcher\;C:\Users\chand\.cargo\bin;C:\Users\chand\AppData\Local\Microsoft\WindowsApps;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\chand\GitHubDesktop\bin;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\chand\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+INCLUDE = None
+CC_x86_64-pc-windows-msvc = None
+CC_x86_64_pc_windows_msvc = None
+HOST_CC = None
+CC = None
+VCINSTALLDIR = None
+VSTEL_MSBuildProjectFullPath = None
+VCToolsVersion = None
+VSCMD_ARG_VCVARS_SPECTRE = None
+WindowsSdkDir = None
+WindowsSDKVersion = None
+LIB = None
+PATH = Some(C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release;C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\1E.Performance.Assist\Extensibility\NomadBranch;C:\msys64\mingw64\bin;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\msys64\ucrt64\bin;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\chand\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\chand\AppData\Local\Programs\Python\Python313\;C:\Users\chand\AppData\Local\Programs\Python\Launcher\;C:\Users\chand\.cargo\bin;C:\Users\chand\AppData\Local\Microsoft\WindowsApps;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\chand\GitHubDesktop\bin;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\chand\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+INCLUDE = None
+cargo:rerun-if-env-changed=ARFLAGS
+ARFLAGS = None
+cargo:rerun-if-env-changed=HOST_ARFLAGS
+HOST_ARFLAGS = None
+cargo:rerun-if-env-changed=ARFLAGS_x86_64_pc_windows_msvc
+ARFLAGS_x86_64_pc_windows_msvc = None
+cargo:rerun-if-env-changed=ARFLAGS_x86_64-pc-windows-msvc
+ARFLAGS_x86_64-pc-windows-msvc = None
+AR_x86_64-pc-windows-msvc = None
+AR_x86_64_pc_windows_msvc = None
+HOST_AR = None
+AR = None
+CC_PREFER_CLANG_CL_OVER_MSVC = None
+VCINSTALLDIR = None
+VSTEL_MSBuildProjectFullPath = None
+VCToolsVersion = None
+VSCMD_ARG_VCVARS_SPECTRE = None
+WindowsSdkDir = None
+WindowsSDKVersion = None
+LIB = None
+PATH = Some(C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release;C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\1E.Performance.Assist\Extensibility\NomadBranch;C:\msys64\mingw64\bin;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\msys64\ucrt64\bin;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\chand\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\chand\AppData\Local\Programs\Python\Python313\;C:\Users\chand\AppData\Local\Programs\Python\Launcher\;C:\Users\chand\.cargo\bin;C:\Users\chand\AppData\Local\Microsoft\WindowsApps;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\chand\GitHubDesktop\bin;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\chand\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+INCLUDE = None
+CC_x86_64-pc-windows-msvc = None
+CC_x86_64_pc_windows_msvc = None
+HOST_CC = None
+CC = None
+VCINSTALLDIR = None
+VSTEL_MSBuildProjectFullPath = None
+VCToolsVersion = None
+VSCMD_ARG_VCVARS_SPECTRE = None
+WindowsSdkDir = None
+WindowsSDKVersion = None
+LIB = None
+PATH = Some(C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release;C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\1E.Performance.Assist\Extensibility\NomadBranch;C:\msys64\mingw64\bin;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\msys64\ucrt64\bin;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\chand\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\chand\AppData\Local\Programs\Python\Python313\;C:\Users\chand\AppData\Local\Programs\Python\Launcher\;C:\Users\chand\.cargo\bin;C:\Users\chand\AppData\Local\Microsoft\WindowsApps;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\chand\GitHubDesktop\bin;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\chand\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+INCLUDE = None
+ARFLAGS = None
+HOST_ARFLAGS = None
+ARFLAGS_x86_64_pc_windows_msvc = None
+ARFLAGS_x86_64-pc-windows-msvc = None
+AR_x86_64-pc-windows-msvc = None
+AR_x86_64_pc_windows_msvc = None
+HOST_AR = None
+AR = None
+CC_PREFER_CLANG_CL_OVER_MSVC = None
+VCINSTALLDIR = None
+VSTEL_MSBuildProjectFullPath = None
+VCToolsVersion = None
+VSCMD_ARG_VCVARS_SPECTRE = None
+WindowsSdkDir = None
+WindowsSDKVersion = None
+LIB = None
+PATH = Some(C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release;C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\1E.Performance.Assist\Extensibility\NomadBranch;C:\msys64\mingw64\bin;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\msys64\ucrt64\bin;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\chand\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\chand\AppData\Local\Programs\Python\Python313\;C:\Users\chand\AppData\Local\Programs\Python\Launcher\;C:\Users\chand\.cargo\bin;C:\Users\chand\AppData\Local\Microsoft\WindowsApps;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\chand\GitHubDesktop\bin;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\chand\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+INCLUDE = None
+CC_x86_64-pc-windows-msvc = None
+CC_x86_64_pc_windows_msvc = None
+HOST_CC = None
+CC = None
+VCINSTALLDIR = None
+VSTEL_MSBuildProjectFullPath = None
+VCToolsVersion = None
+VSCMD_ARG_VCVARS_SPECTRE = None
+WindowsSdkDir = None
+WindowsSDKVersion = None
+LIB = None
+PATH = Some(C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release;C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\1E.Performance.Assist\Extensibility\NomadBranch;C:\msys64\mingw64\bin;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\msys64\ucrt64\bin;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\chand\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\chand\AppData\Local\Programs\Python\Python313\;C:\Users\chand\AppData\Local\Programs\Python\Launcher\;C:\Users\chand\.cargo\bin;C:\Users\chand\AppData\Local\Microsoft\WindowsApps;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\chand\GitHubDesktop\bin;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\chand\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+INCLUDE = None
+ARFLAGS = None
+HOST_ARFLAGS = None
+ARFLAGS_x86_64_pc_windows_msvc = None
+ARFLAGS_x86_64-pc-windows-msvc = None
+CC_PREFER_CLANG_CL_OVER_MSVC = None
+VCINSTALLDIR = None
+VSTEL_MSBuildProjectFullPath = None
+VCToolsVersion = None
+VSCMD_ARG_VCVARS_SPECTRE = None
+WindowsSdkDir = None
+WindowsSDKVersion = None
+LIB = None
+PATH = Some(C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release;C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\deps;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\lib\rustlib\x86_64-pc-windows-msvc\lib;C:\windows\system32;C:\windows;C:\windows\System32\Wbem;C:\windows\System32\WindowsPowerShell\v1.0\;C:\windows\System32\OpenSSH\;C:\Program Files\HP\1E.Performance.Assist\Extensibility\NomadBranch;C:\msys64\mingw64\bin;C:\ProgramData\chocolatey\bin;C:\msys64\ucrt64\bin;C:\msys64\ucrt64\bin;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\chand\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\chand\AppData\Local\Programs\Python\Python313\;C:\Users\chand\AppData\Local\Programs\Python\Launcher\;C:\Users\chand\.cargo\bin;C:\Users\chand\AppData\Local\Microsoft\WindowsApps;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin;C:\ProgramData\chocolatey\bin;C:\ProgramData\chand\GitHubDesktop\bin;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\chand\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\chand\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\chand\.rustup\toolchains\stable-x86_64-pc-windows-msvc\bin)
+INCLUDE = None
+CC_x86_64-pc-windows-msvc = None
+CC_x86_64_pc_windows_msvc = None
+HOST_CC = None
+CC = None
+cargo:rustc-link-lib=static=onig
+cargo:rustc-link-search=native=C:\Users\chand\Desktop\transformer_timeseries\iTransformer\target\release\build\onig_sys-125edb38cea8533e\out
