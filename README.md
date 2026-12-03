@@ -2,12 +2,8 @@
 
 A lightweight **iTransformer-based cache management system** for coordinated placement across a three-tier **DRAM / SSD / NVMe** hierarchy.
 
-This project was developed for **CS 595 — Scalable Computing for AI** at Illinois Institute of Technology.
+**Guide:** Neeraj Rajesh  
 
-**Student:** Chandra Sekhar Punugoti  
-**PhD Lead:** Neeraj Rajesh  
-**Course:** CS 595 — Scalable Computing for AI  
-**Semester:** Fall 2026
 
 ---
 
